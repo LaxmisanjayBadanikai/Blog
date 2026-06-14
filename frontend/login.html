@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login — BlogSphere</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar" id="navbar"></nav>
+
+  <main class="form-wrap">
+    <div class="card">
+      <h2 style="text-align:center;margin-bottom:8px">Welcome Back</h2>
+      <p class="muted" style="margin-bottom:20px">Log in to continue</p>
+
+      <form id="login-form" novalidate>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="••••••" required />
+        </div>
+        <div class="error-text" id="form-error"></div>
+        <button type="submit" class="btn btn-primary btn-block">Login</button>
+      </form>
+
+      <p class="muted">No account? <a href="register.html" style="color:var(--primary)">Sign up</a></p>
+      <p class="muted" style="font-size:.8rem">Demo: alice@blog.com / alice123</p>
+    </div>
+  </main>
+
+  <div id="toast-container"></div>
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

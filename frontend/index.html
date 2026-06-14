@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlogSphere — Share Your Story</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar" id="navbar"></nav>
+
+  <header class="hero">
+    <div class="container">
+      <h1>Where Ideas Find Their Voice</h1>
+      <p>BlogSphere is a place to write, read, and discuss. Publish your stories and join the conversation.</p>
+      <a href="home.html" class="btn btn-accent">Explore Blogs</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="features">
+      <div class="feature-card"><div class="icon">✍️</div><h3>Write Freely</h3><p>Create and publish posts with a clean editor.</p></div>
+      <div class="feature-card"><div class="icon">💬</div><h3>Discuss</h3><p>Comment on posts and engage with others.</p></div>
+      <div class="feature-card"><div class="icon">🔒</div><h3>Secure</h3><p>JWT auth keeps your account safe.</p></div>
+      <div class="feature-card"><div class="icon">👤</div><h3>Your Profile</h3><p>Track your posts and comments in one place.</p></div>
+    </div>
+
+    <div style="text-align:center;margin-bottom:50px">
+      <h2 class="section-title" style="text-align:center">Start Writing Today</h2>
+      <a href="register.html" class="btn btn-primary">Create an Account</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><h4>BlogSphere</h4><p>A place for writers and readers.</p></div>
+      <div><h4>Explore</h4><a href="home.html">All Blogs</a><a href="create.html">Write a Post</a></div>
+      <div><h4>Account</h4><a href="login.html">Login</a><a href="register.html">Register</a></div>
+      <div><h4>Contact</h4><p>hello@blogsphere.com</p></div>
+    </div>
+    <div class="footer-bottom">© 2026 BlogSphere. Built for learning.</div>
+  </footer>
+
+  <div id="toast-container"></div>
+  <script src="js/api.js"></script>
+</body>
+</html>

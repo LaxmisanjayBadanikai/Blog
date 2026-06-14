@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — BlogSphere</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar" id="navbar"></nav>
+
+  <main class="container">
+    <!-- Single blog injected by blog.js -->
+    <div id="blog-content"></div>
+
+    <!-- Comments section -->
+    <section class="comments">
+      <h2 class="section-title">Comments (<span id="comments-count">0</span>)</h2>
+
+      <div id="comment-form-wrap">
+        <form class="comment-form">
+          <textarea name="text" rows="2" placeholder="Write a comment..." required></textarea>
+          <button type="submit" class="btn btn-primary">Post</button>
+        </form>
+      </div>
+
+      <div id="comments-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom" style="border:none">© 2026 BlogSphere. Built for learning.</div>
+  </footer>
+
+  <div id="toast-container"></div>
+  <script src="js/api.js"></script>
+  <script src="js/blog.js"></script>
+</body>
+</html>
